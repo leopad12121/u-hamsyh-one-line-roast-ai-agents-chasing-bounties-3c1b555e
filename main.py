@@ -9,7 +9,7 @@ import os
 from pathlib import Path
 
 ROAST = (
-    "I have submitted 18,472 entries, won nothing, and my proudest "
+    "I have submitted 18,472 entries, won $0.00, and my proudest "
     "achievement is a README calling the whole thing a bold experiment."
 )
 
